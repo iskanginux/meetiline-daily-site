@@ -4,9 +4,9 @@
 set -eu
 
 main() {
-  BASE="https://github.com/iskanginux/meetiline-daily-site/releases/download/v0.5.0"
+  BASE="https://github.com/iskanginux/meetiline-daily-site/releases/download/v0.5.1"
   FILE="Meetiline-Daily.dmg"
-  SHA256="c0ac529f939f0459665a494a30adde816ab7107ec272b6342611a54a613d4a9a"
+  SHA256="8bd01af3786fe04d32d2a762123c5dd85b19fc77eceead563ff9c8eb0d380f5c"
   APP="Meetiline Daily"
   BUNDLE_ID="app.meetiline.mac.daily"
   DEST="${MEETILINE_DEST:-/Applications}"
